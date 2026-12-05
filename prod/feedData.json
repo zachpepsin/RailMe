@@ -31,13 +31,6 @@
 					"endDateTime":"2026-11-22T23:59"
 				},
 				{
-					"header":"Special Schedule\nNovember 29th",
-					"description":"On November 29th, from 10:30pm to 11:58pm, PATCO is operating on a special schedule that is not reflected in RailMe.",
-					"url":"https://www.ridepatco.org/schedules/TW_2026-11-29.pdf",
-					"startDateTime":"",
-					"endDateTime":"2026-11-29T23:59"
-				},
-				{
 					"header":"Special Schedule\nDecember 2nd",
 					"description":"On December 2nd, PATCO is operating on a special schedule that is not reflected in RailMe.",
 					"url":"https://www.drpa.org/PATCOschedules/2026-12-02.pdf",
@@ -52,10 +45,24 @@
 					"endDateTime":"2026-12-03T23:59"
 				},
 				{
+					"header":"Special Schedule\nDecember 6th",
+					"description":"On December 6th, from 10:30pm to 11:58pm, PATCO is operating on a special schedule that is not reflected in RailMe.",
+					"url":"https://www.ridepatco.org/schedules/TW_2026-12-06.pdf",
+					"startDateTime":"",
+					"endDateTime":"2026-12-06T23:59"
+				},
+				{
+					"header":"Special Schedule\nDecember 7th",
+					"description":"On December 7th, from 10:30pm to 11:58pm, PATCO is operating on a special schedule that is not reflected in RailMe.",
+					"url":"http://ridepatco.org/schedules/TW_2026-12-07.pdf",
+					"startDateTime":"",
+					"endDateTime":"2026-12-07T23:59"
+				},
+				{
 					"header":"Possible Special Schedule",
 					"description":"PATCO may be operating on a special schedule. Go to RidePATCO.org for more information.",
 					"url":"https://www.ridepatco.org/schedules/schedules.asp",
-					"startDateTime":"2026-12-04T04:00",
+					"startDateTime":"2026-12-08T04:00",
 					"endDateTime":""
 				}
 			],
