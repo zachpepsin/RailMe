@@ -57,7 +57,7 @@
       },
       {
       	"name":"septa",
-        "prodCsvFolder":"septa_20261101",
+        "prodCsvFolder":"septa_20261122",
         "devCsvFolder":"septa_20261122",
 		"alerts" :
 			[
