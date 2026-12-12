@@ -1,0 +1,10 @@
+timeframe_group_id,start_time,end_time,service_id
+weekend,00:00:00,24:00:00,SID189794
+weekday,00:00:00,24:00:00,SID189798
+weekend,00:00:00,24:00:00,SID189800
+weekend,00:00:00,24:00:00,SID189801
+weekday,00:00:00,24:00:00,SID190146
+weekday,00:00:00,24:00:00,SID190316
+weekday,00:00:00,24:00:00,SID190145
+weekend,00:00:00,24:00:00,SID189793
+weekend,00:00:00,24:00:00,SID190077
