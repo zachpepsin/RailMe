@@ -31,11 +31,11 @@
 					"endDateTime":"2026-12-09T23:59"
 				},
 				{
-					"header":"Special Schedule\nDecember 10th",
-					"description":"On December 10th, PATCO is operating on a special schedule that is not reflected in RailMe.",
-					"url":"https://www.ridepatco.org/schedules/TW_2026-12-10.pdf",
+					"header":"Special Schedule\nDecember 13th",
+					"description":"On December 13th, PATCO is operating on a special schedule that is not reflected in RailMe.",
+					"url":"https://www.ridepatco.org/schedules/TW_2026-12-13.pdf",
 					"startDateTime":"",
-					"endDateTime":"2026-12-10T23:59"
+					"endDateTime":"2026-12-13T23:59"
 				},
 				{
 					"header":"Special Schedule\nDecember 11th - EASTBOUND",
