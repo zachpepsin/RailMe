@@ -38,17 +38,17 @@
 					"endDateTime":"2026-12-13T23:59"
 				},
 				{
-					"header":"Special Schedule\nDecember 11th - EASTBOUND",
-					"description":"On December 11th, from 10:25pm to 11:33pm, PATCO is operating on a special schedule for EASTBOUND trains that is not reflected in RailMe.",
-					"url":"https://www.ridepatco.org/schedules/TW_2026-12-11.pdf",
+					"header":"Special Schedule\nDecember 14th - EASTBOUND",
+					"description":"On December 14th, from 9:25pm to 11:33pm, PATCO is operating on a special schedule for EASTBOUND trains that is not reflected in RailMe.",
+					"url":"https://www.ridepatco.org/schedules/TW_2026-12-14.pdf",
 					"startDateTime":"",
-					"endDateTime":"2026-12-11T23:59"
+					"endDateTime":"2026-12-14T23:59"
 				},
 				{
 					"header":"Possible Special Schedule",
 					"description":"PATCO may be operating on a special schedule. Go to RidePATCO.org for more information.",
 					"url":"https://www.ridepatco.org/schedules/schedules.asp",
-					"startDateTime":"2026-12-12T04:00",
+					"startDateTime":"2026-12-15T04:00",
 					"endDateTime":""
 				}
 			],
